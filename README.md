@@ -29,10 +29,10 @@ CityMatrix是一个自动化的城市网站矩阵生成系统，可以为300个�
 
 ```bash
 # 克隆项目
-cd haiwai-wanzhan
+git clone https://github.com/asset-income-app/citymatrix.git
+cd citymatrix
 
-# 安装依赖（如果有）
-pip install -r requirements.txt
+# 无需第三方依赖：仅使用 Python 标准库
 ```
 
 ### 3. 运行测试
@@ -63,7 +63,7 @@ python src/main.py --batch --cities-file data/cities.json
 ## 📁 项目结构
 
 ```
-haiwai-wanzhan/
+citymatrix/
 │
 ├── docs/                    # 项目文档
 │   ├── PROJECT_PLAN.md
