@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+*.egg-info/
+
+# 生成产物（可由 src/main.py 重新生成，共约 500 MB / 10 万+ 文件）
+output/
+logs/
+
+# 环境与编辑器
+.env
+.env.*
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
